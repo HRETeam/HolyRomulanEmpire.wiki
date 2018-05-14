@@ -1,6 +1,6 @@
 What, you expected anything beyond "just look at Victoria 2"?
 
-https://imgur.com/L7C6CbD
+![Economu](https://i.imgur.com/9ZdgrzL.png)
 
 This is how resources flow.
 Definitions:
