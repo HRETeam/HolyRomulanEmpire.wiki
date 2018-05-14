@@ -1,11 +1,11 @@
 **Galatic Map**
 
-<Under Development>
+[Under Development]
 
 **Solar Map**
 
-<Under Development>
+[Under Development]
 
 **Satellite Map**
 
-<Under Development>
+[Under Development]
